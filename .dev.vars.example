@@ -1,0 +1,4 @@
+# Bağlantı adresinin gizli parçası. En az 12 karakter, Türkçe harf ve boşluk olmadan (örnek: ayse-hoca-gorsel-2027)
+ERISIM_ANAHTARI=en-az-12-karakter-gizli-kelime
+# İsteğe bağlı yedek: enter.pollinations.ai adresinden alınan anahtar. Yoksa "yok" yazın.
+POLLINATIONS_KEY=yok
