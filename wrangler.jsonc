@@ -1,0 +1,10 @@
+{
+  // Deneme FLUX V5 • Cloudflare Worker ayarları
+  "name": "deneme-flux-v5",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "ai": { "binding": "AI" },
+  "vars": { "POLLINATIONS_MODEL": "flux" },
+  "observability": { "enabled": true }
+}

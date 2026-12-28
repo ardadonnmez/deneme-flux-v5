@@ -1,0 +1,20 @@
+{
+  "name": "deneme-flux-v5",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "test": "node --experimental-strip-types test/test.ts",
+    "skill": "node tools/build-skill.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0",
+    "@modelcontextprotocol/client": "2.6.0"
+  }
+}
